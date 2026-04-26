@@ -1,0 +1,19 @@
+{
+  "name": "Wander-Urlaub-Planer",
+  "short_name": "Wandern",
+  "description": "Offline-faehiger Planer fuer Wanderurlaube, Tagesnotizen, Tickets und Karten.",
+  "start_url": ".",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#2d6a4f",
+  "background_color": "#f4fbf7",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='96' fill='%232d6a4f'/%3E%3Cpath d='M72 364 196 156l82 136 46-74 116 146H72Z' fill='%23f4fbf7'/%3E%3Ccircle cx='366' cy='132' r='36' fill='%23ffd166'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
